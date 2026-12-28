@@ -19,4 +19,6 @@ Helps security staff find a car's owner without having to leave their post.
 
 Swift, SwiftUI, and the iPhone camera, plus a bit of on-device machine learning when I'm feeling brave.
 
+Want to see my design work? Come say hi at **[my portfolio](https://vanessaaudreylia.pages.dev/)** ✨
+
 Thanks for stopping by. I hope something here makes you smile! 💛
