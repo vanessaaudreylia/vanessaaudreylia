@@ -1,21 +1,22 @@
-# Hi, I'm Vanessa Audreylia
+# Hi, I'm Vanessa! 👋
 
-I build iOS apps with Swift and SwiftUI. Most of my projects use the camera or on-device machine learning to solve small everyday problems.
+I'm a product designer who codes for fun.
 
-## Projects
+I love the moment when a sketch turns into something you can actually tap. So I design things, then open Xcode to see if I can bring them to life. Sometimes it works on the first try. Usually it doesn't, and that's part of the fun.
 
-**Fridgie** (in development)\
-A fridge companion that helps you keep track of groceries, use food before it expires, and waste less.\
-`SwiftUI` `SwiftData`
+## Little things I've made with love
 
-**Halal ingredient scanner** (team project)\
-Scan the ingredients on a package and get a halal status analysis.\
-`SwiftUI` `Vision` `Core ML` `Natural Language`
+🥑 **Fridgie** (still growing)\
+A tiny fridge companion that reminds you about the food you forgot, so less of it ends up in the bin.
 
-**[Parking Plate Scanner](https://github.com/fachryanwarr/apple-chal-1)** (team project)\
-Helps security staff identify the owner of a parked vehicle by scanning its license plate. Works offline.\
-`SwiftUI` `Vision` `AVFoundation`
+🌙 **Halal ingredient scanner** (made with friends)\
+Scan the ingredients on a package and get a little peace of mind before you eat.
 
-## Tools
+🚗 **[Parking Plate Scanner](https://github.com/fachryanwarr/apple-chal-1)** (made with friends)\
+Helps security staff find a car's owner without having to leave their post.
 
-Swift, SwiftUI, SwiftData, Vision, Core ML, AVFoundation, WidgetKit, Xcode, Git
+## What I play with
+
+Swift, SwiftUI, and the iPhone camera, plus a bit of on-device machine learning when I'm feeling brave.
+
+Thanks for stopping by. I hope something here makes you smile! 💛
